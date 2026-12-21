@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['puddle']
+
+roboflow:
+  workspace: priyanshu-jha-rnpw3
+  project: wet-floor-detection-v1-qdnta
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/priyanshu-jha-rnpw3/wet-floor-detection-v1-qdnta/dataset/3

@@ -4,7 +4,7 @@ from ultralytics import YOLO
 IP = "172.20.10.3"
 # STREAM = f"http://{IP}:81/stream"
 # model = YOLO("yolov8n-seg.pt")
-model = YOLO("best_m.pt")
+model = YOLO("old/best_m.pt")
 STREAM = 0
 cap = cv2.VideoCapture(STREAM)
 
