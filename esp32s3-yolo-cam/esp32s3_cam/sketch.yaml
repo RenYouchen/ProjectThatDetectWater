@@ -1,0 +1,2 @@
+# 適用有 8MB OPI PSRAM 的板子（N16R8、N8R8）。Flash 用 4MB 設定，較大的 Flash 也能執行
+default_fqbn: esp32:esp32:esp32s3:PSRAM=opi,PartitionScheme=huge_app
