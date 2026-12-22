@@ -1,0 +1,10 @@
+path: M:/ProjectThatDetectWater
+train:
+  - puddle.v5i.yolo26/train/images
+  - Wet floor.v1i.yolo26/train/images
+  - Wet Floor Detection - V1.v3-v1.2.yolo26/train/images
+val:
+  - puddle.v5i.yolo26/valid/images
+  - Wet Floor Detection - V1.v3-v1.2.yolo26/valid/images
+nc: 1
+names: ['puddle']
